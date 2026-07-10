@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="WordleAI/WordleAI.vcxproj" Id="bf772418-7734-42ac-ba27-53e4f1fc4cae" />
+</Solution>
